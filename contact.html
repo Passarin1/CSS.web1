@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Viagem Criativa | Contato</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="envoltorio-pagina">
+    <header class="cabecalho-site">
+      <div class="marca">
+        <img src="images/logo.svg" alt="Logo Viagem Criativa" class="logo" />
+        <div>
+          <h1>Viagem Criativa</h1>
+          <p>Explorando lugares incríveis com estilo</p>
+        </div>
+      </div>
+      <nav class="navegacao-site">
+        <a href="index.html">Início</a>
+        <a href="about.html">Sobre</a>
+        <a href="services.html">Serviços</a>
+        <a href="contact.html" class="ativo">Contato</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="cabecalho-pagina">
+        <h2>Fale conosco</h2>
+        <p>Preencha o formulário abaixo para começar a planejar sua viagem criativa.</p>
+      </section>
+
+      <section class="linha-dividida conteudo-contato">
+        <div class="formulario-contato">
+          <form>
+            <label for="name">Nome completo</label>
+            <input type="text" id="name" name="name" placeholder="Seu nome" required />
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+
+            <label for="destination">Destino preferido</label>
+            <select id="destination" name="destination">
+              <option value="praia">Praia</option>
+              <option value="cidade">Cidade histórica</option>
+              <option value="natureza">Natureza</option>
+            </select>
+
+            <fieldset>
+              <legend>Adicione interesses</legend>
+              <div class="grupo-checkbox">
+                <label><input type="checkbox" name="interests" value="gastronomia" /> Gastronomia</label>
+                <label><input type="checkbox" name="interests" value="arte" /> Arte</label>
+                <label><input type="checkbox" name="interests" value="aventura" /> Aventura</label>
+              </div>
+            </fieldset>
+
+            <label for="message">Mensagem</label>
+            <textarea id="message" name="message" rows="4" placeholder="Conte o que deseja incluir na sua viagem"></textarea>
+
+            <label class="checkbox-inline"><input type="checkbox" name="newsletter" /> Quero receber novidades por email</label>
+
+            <button type="submit">Enviar pedido</button>
+          </form>
+        </div>
+        <div class="informacoes-contato caixa-info">
+          <img src="images/contact.svg" alt="Contato" />
+          <h4>Estamos prontos para ajudar</h4>
+          <p>Se preferir, fale conosco por email ou telefone. Adoramos montar viagens criativas.</p>
+          <p>Email: contato@viagemcriativa.com</p>
+          <p>Telefone: +55 11 1234-5678</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="rodape-site">
+      <div class="secao-rodape">
+        <h3>Contato</h3>
+        <p>contato@viagemcriativa.com</p>
+        <p>+55 11 1234-5678</p>
+      </div>
+      <div class="secao-rodape">
+        <h3>Redes sociais</h3>
+        <p>Instagram | Facebook | YouTube</p>
+      </div>
+      <div class="secao-rodape">
+        <p>© 2026 Viagem Criativa. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
